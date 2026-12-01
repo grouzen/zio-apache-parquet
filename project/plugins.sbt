@@ -12,4 +12,4 @@ addSbtPlugin("org.typelevel"  % "sbt-tpolecat"       % "0.5.7")
 addSbtPlugin("com.github.sbt" % "sbt-ci-release"     % "1.12.1")
 
 // Benchmarks
-addSbtPlugin("pl.project13.scala" % "sbt-jmh" % "0.4.8")
+addSbtPlugin("com.github.sbt" % "sbt-jmh" % "0.4.9")
