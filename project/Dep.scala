@@ -4,10 +4,10 @@ import sbt.Keys.scalaVersion
 object Dep {
 
   object V {
-    val zio           = "2.1.27"
+    val zio           = "2.1.28"
     val zioSchema     = "1.8.7"
     val zioPrelude    = "1.0.0-RC49"
-    val zioStreams    = "2.1.27"
+    val zioStreams    = "2.1.28"
     val apacheParquet = "1.18.2"
     val apacheHadoop  = "3.5.0"
     val parquet4s     = "2.23.0"
@@ -42,12 +42,12 @@ object Dep {
   lazy val hadoopMapred = O.apacheHadoop % "hadoop-mapred" % "0.22.0"
   lazy val scalaReflect = Def.setting("org.scala-lang" % "scala-reflect" % scalaVersion.value % "provided")
 
-  lazy val parquet4sCore = O.parquet4s %% "parquet4s-core" % V.parquet4s
-  lazy val parquet4sFs2  = O.parquet4s %% "parquet4s-fs2"  % V.parquet4s
-  lazy val parquet4sAkka  = O.parquet4s %% "parquet4s-akka" % V.parquet4s
+  lazy val parquet4sCore  = O.parquet4s %% "parquet4s-core"  % V.parquet4s
+  lazy val parquet4sFs2   = O.parquet4s %% "parquet4s-fs2"   % V.parquet4s
+  lazy val parquet4sAkka  = O.parquet4s %% "parquet4s-akka"  % V.parquet4s
   lazy val parquet4sPekko = O.parquet4s %% "parquet4s-pekko" % V.parquet4s
-  lazy val fs2Core       = O.fs2       %% "fs2-core"       % V.fs2
-  lazy val catsEffect    = O.typelevel %% "cats-effect"    % V.catsEffect
+  lazy val fs2Core        = O.fs2       %% "fs2-core"        % V.fs2
+  lazy val catsEffect     = O.typelevel %% "cats-effect"     % V.catsEffect
 
   lazy val core = Seq(
     zio,
